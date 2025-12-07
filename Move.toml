@@ -1,0 +1,10 @@
+[package]
+name = "ticket_platform"
+version = "0.0.1"
+
+[dependencies]
+# 'framework/testnet' yerine direkt 'testnet' kullanıyoruz.
+Sui = { git = "https://github.com/MystenLabs/sui.git", subdir = "crates/sui-framework/packages/sui-framework", rev = "testnet" }
+
+[addresses]
+ticket_platform = "0x0"
